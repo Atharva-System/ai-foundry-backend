@@ -1,0 +1,32 @@
+{
+  "orchestration": {
+    "type": "explicit-routing",
+    "description": "User-selected agent routing with RBAC"
+  },
+  "agents": [
+    {
+      "agent_id": "finance-agent",
+      "display_name": "Finance Assistant",
+      "foundry_agent_id": "agent-finance-001",
+      "required_group": "group-finance-team",
+      "enabled": true
+    },
+    {
+      "agent_id": "general-agent",
+      "display_name": "General Assistant",
+      "foundry_agent_id": "agent-general-001",
+      "required_group": null,
+      "enabled": true
+    },
+    {
+      "agent_id": "asst_6jmidr6OCp6omixG80bG83QU",
+      "display_name": "TM_Agent1",
+      "foundry_agent_id": "asst_6jmidr6OCp6omixG80bG83QU",
+      "required_group": null,
+      "enabled": true
+    }
+  ],
+  "rbac_groups": {
+    "group-finance-team": "00000000-0000-0000-0000-000000000001"
+  }
+}
